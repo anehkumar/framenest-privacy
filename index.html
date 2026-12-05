@@ -3,75 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FrameNest Privacy</title>
-    <style>
-      body {
-        margin: 0;
-        font-family: "Segoe UI", "Noto Sans", sans-serif;
-        color: #1c1916;
-        background: #f3efe8;
-        line-height: 1.5;
-      }
-      main {
-        max-width: 720px;
-        margin: 0 auto;
-        padding: 32px 20px 64px;
-      }
-      h1 { letter-spacing: -0.02em; }
-      h2 { margin-top: 1.6em; font-size: 1.1rem; }
-    </style>
+    <title>FrameNest — Local Video Editor</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <main>
-      <h1>FrameNest Privacy Policy</h1>
-      <p>Last updated: 5 December 2026</p>
-      <p>
-        FrameNest is a Chrome extension that edits video, image, and audio files on your device.
-        Media you import is not uploaded to FrameNest servers. FrameNest does not operate a media
-        processing cloud for this extension.
+      <nav aria-label="Site">
+        <a href="./" aria-current="page">Home</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./support.html">Support</a>
+      </nav>
+      <h1>FrameNest</h1>
+      <p class="lede">
+        A local video editor for Chrome. Trim, join, and polish clips on your device — then export
+        MP4 without uploading footage to a cloud editor.
       </p>
-
-      <h2>What stays on your device</h2>
+      <h2>What it does</h2>
       <ul>
-        <li>Imported videos, images, and audio files remain local file references in the editor tab.</li>
-        <li>Project edits are kept in memory for the open editor session.</li>
-        <li>Exports are produced locally and saved through your browser’s download flow.</li>
+        <li>Import local videos (optional logo image and background music)</li>
+        <li>Trim clips on the timeline and join them in order</li>
+        <li>Cut, Fade, or Crossfade between clips</li>
+        <li>Resize to Original, 9:16, 1:1, or 16:9</li>
+        <li>Add on-screen text and a logo overlay</li>
+        <li>Mix original audio with one music track</li>
+        <li>Export MP4 locally with progress and cancel</li>
       </ul>
-
-      <h2>What FrameNest stores</h2>
+      <h2>Privacy first</h2>
       <p>
-        FrameNest may store small preferences with Chrome local storage (or the page’s local storage
-        when running outside the extension context), such as:
+        Processing stays on your device. No account, no analytics SDK, and no FrameNest media upload
+        for editing. Read the <a href="./privacy.html">privacy policy</a>.
       </p>
-      <ul>
-        <li>Last chosen export quality</li>
-        <li>Last chosen maximum output size</li>
-      </ul>
+      <h2>Get help</h2>
       <p>
-        FrameNest does not store your video files in Chrome sync storage. Closing the editor tab
-        discards the in-memory project unless you have already downloaded an export.
-      </p>
-
-      <h2>What FrameNest does not do</h2>
-      <ul>
-        <li>No analytics or tracking SDKs</li>
-        <li>No advertising networks inside the extension</li>
-        <li>No account sign-in</li>
-        <li>No remote fonts or remote executable scripts</li>
-        <li>No AI API calls</li>
-        <li>No collection of browsing history</li>
-      </ul>
-
-      <h2>Permissions</h2>
-      <p>
-        The extension requests only the permissions needed for local preferences storage. It does not
-        request broad website access or browsing-history access for the first release.
-      </p>
-
-      <h2>Contact</h2>
-      <p>
-        For privacy questions about this extension, contact the publisher listed on the Chrome Web
-        Store listing when published.
+        Questions or issues? Visit <a href="./support.html">Support</a>.
       </p>
     </main>
   </body>
